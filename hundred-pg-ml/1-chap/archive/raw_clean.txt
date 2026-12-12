@@ -1,0 +1,71 @@
+Machine Learning can be defined as the process of solving a practical probl5DK
+problem by dealing with a data set gathered through various formats and bui3DK
+building a statistical model based on that data.
+
+There are four types of learning: supervised, semi-supervised, unsupervised12DK
+unsupervised, and reinforcement learning. In supervised learning, we use a K
+dataset of labeled examples where each element is called a feature vector. K
+Each feature vector has dimensions that describe the examples alone, used t1DK
+to create labels for different target classes.
+
+The goal of supervised learning is to produce a model that takes a feature K
+vector x as input and outputs information allowing us to reduce the label f1DK
+for this feature vector.
+
+Unsupervised learning uses an unlabeled dataset where we don't know the tar3DK
+target class or if it exists. The algorithm's task is to create a model tha3DK
+that transforms a feature x into another vector, finding unique patterns wi2DK
+within the data set.
+
+There are multiple types of models under unsupervised learning, including d1DK
+dimensionality reduction and outlier detection. Trusting dimensionality red3DK
+reduction can help reduce data size, while outlier detection identifies unu3DK
+unusual values in the dataset.
+
+Semi-supervised learning combines unlabeled and labeled datasets, where the3DK
+the algorithm is taught to find or compute a better model using both sets.
+
+Reinforcement learning involves an agent that perceives state as a vector o1DK
+of features, executes a sequence of actions based on the state, and decides7DK
+decides whether to give a reward or penalty. The goal is to learn a policy K
+maximizing expected average reward, similar to supervised learning.
+
+The action is optimal if it maximizes the expected average reward. Detailed8DK
+Detailed versions of supervised learning include input/output pairs, classi6DK
+classification, and regression. Classification involves categorizing exampl6DK
+examples into limited outputs, whereas regression finds targets for specifi7DK
+specific classes.
+
+An example of using supervised learning for spam email detection uses suppo5DK
+support vector machine (SVM) algorithm. SVM can decide if an email is spam K
+or not, assigning numerical values (plus one for spam, minus one for non-sp6DK
+non-spam).
+
+In the context of SVM, every feature has a point in high-dimensional space.6DK
+space. The boundary separating examples of different classes is called the K
+decision boundary, defined by two parameters: real value vector w and a rea3DK
+real number b (weight and bias).
+
+The equation of the hyperplane represents the boundary, and the learning al2DK
+algorithm leverages the dataset to find optimal values for w and b.
+
+Once the learning algorithm identifies these optimum values, it creates the3DK
+the model f of x. Predicting whether an email is spam or not involves takin5DK
+taking the text, converting it into a feature vector, multiplying with the K
+vector, subtracting b, and taking the sign of that result.
+
+The goal is to have the hyperplane separate positive examples from negative8DK
+negative ones with the largest margin, which contributes to better generali8DK
+generalization and classification accuracy. The solution of this optimizing10DK
+optimizing problem given by w and b is called the statistical model or simp4DK
+simply the model.
+
+The process of building the model is called training. SVM can also incorpor8DK
+incorporate kernels that make the decision boundary arbitrarily nonlinear. K
+In some cases, incorporating a penalty hypermeter for misclassification err3DK
+errors of specific classes improves the accuracy of the model.
+
+The form of the decision boundary determines the accuracy of the model, and3DK
+and different learning algorithms differentiate based on their mathematical12DK
+mathematical or algorithmic computation.
+

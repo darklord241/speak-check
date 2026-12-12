@@ -1,0 +1,52 @@
+Chapter 5, Basic Practice, Section 5.1, Feature Engineering.
+
+The problem of transforming raw data into a dataset is called Feature Engin
+Engineering. It is a labor-intensive process that demands creativity and pr
+preferably domain knowledge from the data analyst. The role of the data ana
+analyst is to create informative features that allow the learning algorithm
+algorithm to build a model that predicts well on labels of the data used fo
+for training.
+
+Highly informative features are also known as features with high predictive
+predictive power. A model has low bias when it predicts well the training d
+data, meaning it makes few mistakes when trying to predict the labels of th
+the examples used to build the model.
+
+5.1.1 One Hot Encoding
+
+Some learning algorithms only work with numerical feature vectors. When a c
+categorical feature is present in the dataset, we try to convert it into se
+several binary features. This increases the dimensionality of the feature v
+vectors and should not be done when an order among the values is not import
+important to avoid increasing the dimensionality unnecessarily.
+
+Using ordered numbers as values can confuse the learning algorithm because 
+it may try to find regularity where none exists, which can lead to overfitt
+overfitting. Instead, we use binary features without any order to avoid thi
+this issue.
+
+5.1.2 Binning
+
+Binning is the process of converting a continuous feature into multiple bin
+binary features called bins or buckets based on value ranges. For example, 
+instead of representing age as a single real-value feature, it can be conve
+converted into multiple ranges.
+
+In some cases, carefully designed binning can help the learning algorithm l
+learn using fewer examples when there is a hint that if the value falls wit
+within a specific range, the exact value does not matter.
+
+5.1.3 Normalization
+
+Normalization is a process of converting a natural range of values for a nu
+numerical feature into a standard range typically in the interval -1 to 1 o
+or 0 to 1. This helps prevent one feature from dominating others and ensure
+ensures that inputs are roughly in the same relatively small range.
+
+Normalizing data can lead to increased speed of learning and helps prevent 
+problems with computers when working with very small or very big values (nu
+(number overflow).
+
+In practice, normalization uses the minimum, maximum, and particular values
+values of training examples to rescale them.
+

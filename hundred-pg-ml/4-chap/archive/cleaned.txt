@@ -1,0 +1,56 @@
+Chapter 4 Anatomy of a Learning Algorithm. The building blocks of a learning algorithm
+are namely, a loss function, an optimization criteria based on the loss function, for example
+a cost function, and third, an optimization routine that leverages the training data to
+find a solution to the optimization criterion. Now, these are the building blocks of any
+learning algorithm. Now, by reading modern literature on machine
+learning, you often encounter references to gradient descent or stochastic gradient
+descent. These are two most frequently used optimization algorithms used in cases where
+the optimization criterion is differentiable. Gradient descent is an iterative optimization
+algorithm for finding the minimum of a function. To find a local minimum of a function using
+gradient descent, one starts at some random point and takes steps proportional to the
+negative of the gradient of the function at the current point. Gradient descent can be
+used to find optimal parameters for linear and logistic regression, STM and also neural
+networks which we consider later. Gradient descent can be applied anywhere, for example
+let's take an example of the loss function which is the mean squared error. Now, gradient
+descent starts with calculating the partial derivative for every parameter. Now, in linear
+regression, we have two parameters which is w and b. So, when we apply the gradient descent
+upon the mean squared error, we will get two partial derivative equations.
+Now, the learning rate alpha which controls the size of an update where vi, vi denotes
+the values of v and b after using the example xi, yi for the update. So, each v, wi is updated
+after every calculation of the training example. Now, one pass through all training examples
+is called an epoch. Typically, we need multiple epochs until we start seeing that the values
+for w and b don't change much and then we stop. For this, we use mainly Python to implement
+the machine learning algorithms. There are multiple types of gradient descent that are
+available. First, stochastic gradient descent is a version of the algorithm that speeds
+up the computation by approximating the gradient using smaller batches or subsets of the training
+data. Now, SGD itself has various upgrades. Second, edagrad is a version of SGD that scales
+alpha for each parameter according to the history of gradients. As a result, alpha is
+reduced for very large gradients and vice versa. Third, momentum is a method that helps
+accelerate SGD by orienting the gradient descent in the relevant direction and reducing oscillations.
+In neural network training, variants of SGD such as rmsprop and adam are most frequently
+used. Now, notice that gradient descent and its variants are not machine learning algorithms.
+They are solvers of minimization problems in which the function to minimize has a gradient
+in most of the domain, in most points of the domain. The most frequently used open source
+machine learning library is scikit-learn. It's written in Python and C. This is used
+to implement all the different types of machine learning algorithms in Python.
+Learning algorithms' particularities. Now, some algorithms like decision tree learning
+can accept categorical features. For example, if you have a feature color that can take
+values red, yellow or green, you can keep this feature as is. SVM, Logistic and Linear
+Regression, as well as KNN, expect numerical values for all features. Now, all algorithms
+implemented in scikit-learn accept numerical features. Some algorithms like SVM allow the
+data analysts to provide weightings for each class. These weighting influence how the decision
+boundary is drawn. If the weight of some class is high, the learning algorithm tries not
+to make error in predicting training examples of this class, typically for the cost of making
+an error elsewhere. That could be important if instances of some classes are in minority
+near training data, but you would like to avoid misclassifying examples of the class
+as much as possible. Some classification models like SVM and KNN, given a feature vector,
+only output the class. They can return a value in between 0 to 1, which can either be interpreted
+as either how confident the model is about the prediction or as a probability that the
+input example belongs to a certain class. Some classification algorithms build the model
+using the whole dataset at once. If you have got additional labeled examples, you have
+to rebuild the model from scratch. Other algorithms can be trained iteratively one
+batch at a time. Once new training examples are available, you can update the model using
+only the new data. You do not have to go through the whole dataset once again. Finally, some
+algorithms like decision tree, learning, SVM and KNN can be used for both classification
+and regression, where others can only solve one type of problem, either classification
+or regression, but not both.

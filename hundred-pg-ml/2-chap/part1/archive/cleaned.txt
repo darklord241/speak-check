@@ -1,0 +1,30 @@
+This is the first part of the second chapter, Notations and Definitions.
+Now under Notations, we have Scalars, Vectors and Sets.
+Scalars is a simple numerical value which is just has a numerical value and no other directions specified into it.
+A vector is an ordered list of scalar values called attributes.
+Now a vector can be the input to a model or a vector of vectors similar to how we have dictionaries or dictionaries in Python.
+Works as the input for the function.
+Later on, we have the Notations for each one of them where we use X superscript of bracket 1 as the first value of the vector and so on.
+Then we have capital sign notation for capital sigma notation for the summation, capital pi notation for the multiplication and operation of sets.
+Operational sets and operation of vectors.
+Operation on vectors is done individually which means that each attribute of the vector is summed, subtracted or multiplied individually.
+Then we have matrix multiplication where the multiplication of a matrix W by a vector X gives another vector as a result.
+So vector is such a matrix that has only one column whereas a matrix has multiple columns.
+Now if we want to multiply a vector by a matrix then we have to take the transpose of the vector.
+But if you have to multiply a matrix into a vector then we just have to take the normal vector in the column form.
+Then we have functions.
+A function has a co-domain and a domain.
+Domain is the input that we give into it and co-domain is the output that comes out of the corresponding domain input that we give.
+It is recognized as F.
+Now it has F as a local minimum and local maximum and hence the lowest among the local minimum is the global minimum and similarly the highest among the local maximum is the global maximum.
+Then we have max and arg max.
+So max tells us the maximum value of that particular function within the given set whereas arg of max tells us the value of the input for which we will get the maximum in the function.
+This is min and arg min also operate in the same way.
+Then we have assignment operator, then derivative and gradient.
+Now gradient is a generalization of derivative for functions that take several inputs or one input in the form of a vector or some other complex structure.
+Now derivative usually gives us the slope which tells us whether a function is increasing or decreasing at a certain point.
+Now gradient is a generalization of such a derivative which has several inputs that is a vector.
+A vector can have multiple attributes within it or multiple vectors containing multiple attributes in it.
+So a gradient is a vector of partial derivatives.
+So a gradient is also a vector which has the same number of attributes within it as the input that is given into it.
+Yes that's about it.

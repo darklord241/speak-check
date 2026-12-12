@@ -1,0 +1,44 @@
+Support Vector Machine in Summarization is just similar to Linear Recreation, but again is a classification method where
+We it can be defined as Wx-b if it is greater than 1 then the value can be output as 1
+And if it's Wx-b is less than minus 1 then can the output can be classified as minus 1
+So basically there is binomial classification of the output
+Now we have two major questions that are need to be answered
+What if there's noise in the data and no hyper plane can perfectly separate the positive examples from the negative ones?
+And the second one is what is the data cannot be separated using a plane but could be separated by a higher-order polynomial?
+now for the first question where it is dealing with noise we
+Use the hinge loss function which is zero if the constraints are satisfied in other words
+If the Wx lies in the correct side of the decision boundary or if the on the wrong side of the boundary the functions value is proportional to the
+Distance from the decision boundary which means that this hinge loss function will
+penalize if the
+Example is on the wrong side of the hyper plane now the formula can be determined as c times of
+W square plus 1 by n summation of max of 0 or 1 minus y into
+Wx minus p. This is the hinge loss function that is some a max of 0 comma 1 minus y into Wx minus p
+now
+C is usually chosen experimentally just like other things and
+The SVM's that optimize the hinge loss are called a soft margin SVM's while the original formulation is referred to as hard margin SVM's
+Now the C regulates the trade-offs between classifying the training data well minimizing the empirical risk
+Or classifying the future examples well, which is the generalization
+This is dealing with noise now dealing with inherent non-linearity
+Which means if we want to apply a hyper plane of higher degree
+Now SCM's can be adapted to work with data sets that cannot be separated by hyper plane in its original space
+But we have to transform the original space into space of higher dimensionality and this can be done
+Using something known as a kernel trick now the effect of applying a kernel trick is converting of a
+For example a 2d data into a 3d data now this conversion is done through a mapping and
+For this mapping we would have to look into different all kinds of mapping and this would be
+Very inefficient calculation
+Fortunately, we have figured out how to use kernel functions or simply kernels to efficiently work in higher dimensional space
+Without doing this transformation explicitly now to understand how kernel works
+So we have to see the optimization algorithm for SVM which finds the optimal values for W&P
+the method traditionally used to solve the optimization problem in
+SVM's is the method of Lagrange multipliers instead of solving the original problems
+It is convenient to solve an equivalent problem form it like this
+Now the optimization problems becomes a convex quadratic optimization problems efficiently solvable by quadratic programming algorithms
+Now we have noticed in the above that there is two places where the feature vectors are used
+Now if you want to transform our feature vector space into a higher dimensional space we need to transform it using a mapping
+now this can be done using something known as kernels where we convert the
+The
+original feature vectors into higher dimensional vectors now the multiple kernel functions exists
+But the most widely used is RBF kernel which uses the Euclidean distance
+Now it can be seen shown that the feature space of RBF or the radial basis function
+Kernel has an infinite number of dimensions by varying the hypermeter
+Sigma the data analyst can choose between getting a smooth or curvy decision boundary in the original space

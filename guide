@@ -1,0 +1,28 @@
+Current Update 
+ffmpeg -i input.m4a -ar 16000 -ac 1 -af "highpass=f=200, lowpass=f=3000, loudnorm" cleaned.wav
+whisper cleaned.wav --model small --language en --initial_prompt "keywords"
+cat cleaned.txt | ollama run llama3.2 "$(cat clean-up-prompt)" --verbose 2>/dev/null | col -b > raw_clean.txt
+cat raw_clean.txt | ollama run llama3.2 "$(cat master_prompt)" --verbose 2>/dev/null | col -b > notes.md
+
+
+
+1. Initially tried to use aichat but didnt work so switched to ollama but it didnt give proper output 
+Commands used were 
+ffmpeg -i your_file.m4a -ar 16000 -ac 1 cleaned.wav
+whisper section1.m4a --model small
+cat cleaned.txt | ollama run llama3.2 "You are a senior CSE tutor. Review these notes on Cryptography/ML.Fix technical errors, format into structured Markdown, and create a Key Terms table" > notes.md
+
+2. Better approach 
+- ffmpeg -i input.m4a -ar 16000 -ac 1 -af "highpass=f=200, lowpass=f=3000, loudnorm" cleaned.wav
+- 
+- "Act as a transcription editor. Rewrite the following transcript by removing all filler words (ums, uhs), verbal tics, and redundant phrases. Preserve the technical meaning and logical flow of the speaker's points. Do not summarize yet; provide a clean, verbatim-accurate version of the technical content."
+- whisper cleaned.wav --model medium --language en --initial_prompt "Notes on Machine Learning, SVM, Euclidean Norm, Hyperplane, and Statistical Modeling." 
+- cat cleaned.txt | ollama run llama3.2 --verbose 2>/dev/null | col -b > notes.md
+- cat cleaned.txt | ollama run llama3.2 "$(cat master_prompt.txt)" --verbose 2>/dev/null | col -b > notes.md
+
+
+Record your audio 
+activate venv
+whisper file.m4a --model base --output_format text
+cat file.txt | aichat "You are a senior CSE tutor. Review these notes on Cryptography/ML.Fix technical errors, format into structured Markdown, and create a Key Terms table" > notes.md 
+then use glow or bat to view the markdown file 

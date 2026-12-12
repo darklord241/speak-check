@@ -1,0 +1,22 @@
+This is the second part of the second chapter, Notations and Definitions, Section 2.3, unbiased estimators.
+Now, unbiased is the property of the estimators which says that which can be said when an estimator taken across the complete sample set will equal to the true statistical value that we are getting.
+So, this means it is a theoretical value but it is definitely not proven in practicality. It is just saying that unbiased means the data set that we have taken is not biased towards a particular output only but it has taken random examples from the sample set.
+Then we have Bayes rule. Bayes rule as Bayes theorem is to find out the conditional probability is the probability of a random variable X to have a specific value X given that another variable X has a specific value of Y.
+Which means that the probability of a situation happening given that another situation is already being done. This is known as Bayes theorem.
+Then we have parameter estimation. Now, what are parameters? Parameters are the values which we are trying to find out which indicates the relationship between the features and our target attribute.
+Features are the interval that we are giving and the target attribute is the output that we are expecting. Now, parameters are those which connect these two which means that these are the things that are made in the model function.
+Now, if the set of possible values for the parameters is finite, then we can apply some formula such as maximum likelihood or minimum squared error.
+Which means we are trying to find the likelihood of that parameter being used in that particular model function or the minimum squared error which means that the model function which gives the minimum squared error is being used.
+Now, if the set of possible values for that parameter is infinite, then we use something known as gradient descent which will be explained in the later chapters.
+Next, we have classification versus regression. Now, classification is a problem of automatically assigning a label to an unlabeled example.
+Now, these classification can be done upon a target attribute of multiple values.
+Now, target class of having two values is known as binomial classification and higher that is known as multinomial classification.
+Now, there is a way of converting a binomial classification learning algorithm into a multi-class one. This is also explained in further.
+Regression is a problem of predicting a real valued label often called target given an unlabeled example.
+Now, this also has been explained before in chapter one. So, it's not required right now.
+Now, we have model-based versus instance-based learning. Now, model-based learning which means that we find out the parameters based upon the data set that we have been given and we use these parameters in the future testing data that we get as well.
+But in instance-based learning, we use the complete data set to find out the label for the testing data which means that we do not draw any particular parameters out of this training data.
+We use the training data itself to identify the label for the test data. Then, we have shallow learning versus deep learning.
+Shower learning learns the parameters of the model directly from the features of the training example.
+But in deep neural networks or deep learning, contrary to shallow learning, most model parameters are learned not directly from features of the training examples but from the outputs of preceding layers.
+Now, layers are present in deep learning networks which means that the output from one layer is sent to the input of one more layer and these parameters are based upon the input of the previous layer and decides the output of the next layer.

@@ -1,0 +1,45 @@
+Here is the rewritten transcript:
+
+Notations and Definitions.
+
+Scalars are simple numerical values with no other directions specified with
+within them.
+
+Vectors are ordered lists of scalar values called attributes. Vectors can b
+be input into models or vectors of vectors, similar to dictionaries in Pyth
+Python. They work as inputs for functions.
+
+The Notation for each type is defined, using superscript brackets starting 
+from X^1 for the first value of a vector and so on. Capital sigma notation 
+is used for summations, capital pi notation for operations involving sets.
+
+Operational sets and operations on vectors are described. Operations on vec
+vectors involve individual sums, subtractions, or multiplications of each a
+attribute. Vector multiplication by a matrix results in another vector as o
+output.
+
+A vector is considered a matrix with only one column. If multiplying a vect
+vector by a matrix is required, the transpose of the vector must be taken. 
+However, when multiplying a matrix by a vector, the normal vector in column
+column form can be used directly.
+
+Functions are defined as having a co-domain and domain. The domain is the i
+input given to the function, while the co-domain is the output resulting fr
+from that input. Functions have local minimums and maximums; the lowest amo
+among local minimums is the global minimum, and the highest among local max
+maximums is the global maximum.
+
+The max and argmax functions find the maximum value of a function within a 
+set and its corresponding input, respectively. Similarly, min and argmin op
+operate in the same way.
+
+Assignment operators, derivatives, and gradients are discussed. The gradien
+gradient is a generalization of the derivative for functions with multiple 
+inputs or complex structures, representing a vector of partial derivatives 
+with the same number of attributes as the input.
+
+Derivatives provide information on whether a function is increasing or decr
+decreasing at a point through slope values. Gradients offer a more comprehe
+comprehensive understanding by providing a vector of partial derivatives co
+corresponding to each attribute of the input.
+

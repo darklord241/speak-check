@@ -1,0 +1,83 @@
+Chapter 5, Basic Practice, Section 5.1, Feature Engineering.
+The problem of transforming raw data into a dataset is called Feature Engineering.
+The most practical problem is Feature Engineering is a labour intensive process
+that demands from the data analyst a lot of creativity and preferably domain knowledge.
+The role of the data analyst is to create informative features
+because everything measurable can be used as a feature.
+These informative features would allow the learning algorithm
+to build a model that predicts well labels of the data used for training.
+Now, highly informative features are also called features with high predictive power.
+Now, we say that a model has a low bias when it predicts well the training data.
+That is, the model makes few mistakes when we try to predict the labels
+of the examples used to build the model.
+5.1.1, One Hot Encoding.
+Now, some learning algorithms only work with numerical feature vectors.
+One feature in dataset is categorical. We try to convert this into several binary ones.
+By doing so, you increase the dimensionality of your feature vectors.
+And we should not transform these categorical features into an order
+when it's not required to avoid increasing the dimensionality
+because that would imply there's an order among the values in this category
+and this specific order is important for the decision making.
+If the order of a feature's value is not important,
+using ordered numbers as values is likely confuse the learning algorithm
+because the algorithm will try to find a regularity when there's no one
+which may potentially lead to overfitting.
+5.1.2 Binning.
+This is the exact opposite of one hot encoding.
+Here, we convert the numerical feature to a categorical feature.
+Binning, also called bucketing, is a process of converting a continuous feature
+into multiple binary features called bins or buckets typically based on value range.
+For example, instead of representing age as a single real value feature,
+you could convert this into multiple ranges.
+Now, in some cases, a carefully designed binning can help the learning algorithm
+to learn using fewer examples.
+It happens when you have a hint to the learning algorithm
+that if the value of the feature falls within a specific range,
+the exact value of that feature doesn't matter.
+5.1.3 Normalization.
+Normalization is a process of converting a natural range of values
+which a numerical feature can take into a standard range of values
+typically in the interval minus 1 to 1 or 0 to 1.
+Now, why do we normalize?
+Normalizing the data is not a strict requirement.
+However, in practice, it can lead to an increased speed of learning
+and it can also help us prevent the domination of one feature having higher values
+of other features having lower values.
+This can be seen in gradient descent.
+Additionally, it's useful to ensure that our inputs are roughly in the same relatively small range
+to avoid problems with computers when working with very small or very big values,
+also called as number overflow.
+In this way, use the minimum, maximum and the particular values
+of the training example to rescale it.
+5.1.4 Standardization or Z-score Normalization is the procedure
+during which the feature values are rescaled so that they have the properties
+of a standard normal feature with mu is equal to 0 and sigma is equal to 1,
+where mu is the mean and sigma is the standard deviation from the mean.
+So, here we use mu and sigma to rescale these values.
+Now, we might say why do we need normalization and standardization,
+but there's no definitive answer to this question.
+But there are certain conditions that are preferred which are implemented.
+Standardization is mostly used when there's unsupervised learning algorithm
+and also when the features that are distributed close to the normal distribution.
+It's also preferred when they have extremely high or low values
+so that this can be ranged across the means and the standard deviation
+so as to remove the outliers.
+Section 5.1.5 Dealing with Missing Features
+Now, in some cases, the data comes to the analyst in the form of data set with features
+already defined, but some of these values with some features can be missing.
+A typical approach of dealing with missing values for a feature include
+removing the examples with missing features,
+using a learning algorithm that can deal with missing feature values
+and using a data imputation technique.
+5.1.6 Data Imputation Technique is the way of getting values for a particular feature
+whose value is missing for a particular example.
+Now, we can convert this value to the middle of the range of the missing values
+which will not significantly affect the prediction.
+Now, a more advanced technique is to use the missing values as a target variable for regression problem.
+You can use the remaining features which have the particular value
+and predict the missing value, then apply the original model that you want to use.
+But if you have a significantly large data set and just a few features with missing values,
+then you can increase the dimension into a feature by adding a binary indicator
+by saying whether this particular feature has a missing value
+or value that is given already.
+This will be an extra feature that is added on.

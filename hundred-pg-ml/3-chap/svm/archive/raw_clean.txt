@@ -1,0 +1,48 @@
+Support Vector Machine in Summarization is similar to Linear Regression, bu
+but it's a classification method where we define the decision boundary as W
+Wx - b if it's greater than 1, then the output can be classified as 1, and 
+if it's less than -1, then the output can be classified as -1. This is a bi
+binomial classification of the output.
+
+We have two major questions to answer: what if there's noise in the data an
+and no hyperplane can perfectly separate the positive examples from the neg
+negative ones? And what if the data cannot be separated using a plane but c
+could be separated by a higher-order polynomial?
+
+For the first question, where it's dealing with noise, we use the hinge los
+loss function. This function is zero if the constraints are satisfied. If W
+Wx lies in the correct side of the decision boundary or on the wrong side o
+of the boundary, the function value is proportional to the distance from th
+the decision boundary. The hinge loss function is determined as c times squ
+squared plus 1 by n summation of max(0, 1 - y into Wx - p). This formula us
+uses a max of 0 or 1 minus y into Wx minus p.
+
+C is usually chosen experimentally and refers to the trade-offs between cla
+classifying the training data well, minimizing the empirical risk, or class
+classifying future examples well. This deals with noise and inherent non-li
+non-linearity.
+
+For the second question, dealing with inherent non-linearity, we can apply 
+a hyperplane of higher degree using Soft Margin SVMs. However, if the data 
+cannot be separated by a plane in its original space, we need to transform 
+it into a higher-dimensional space using the kernel trick.
+
+The optimization algorithm for SVM finds the optimal values for W and p tra
+traditionally used is the method of Lagrange multipliers. It's convenient t
+to solve an equivalent problem form it like this:
+
+Now, the optimization problems becomes a convex quadratic optimization prob
+problems efficiently solvable by quadratic programming algorithms.
+
+We have noticed that feature vectors are used in two places. If we want to 
+transform our feature vector space into a higher-dimensional space, we need
+need to transform it using a mapping. This can be done using something know
+known as kernels where we convert the original feature vectors into higher-
+higher-dimensional vectors.
+
+Multiple kernel functions exist but the most widely used is RBF kernel whic
+which uses the Euclidean distance. The feature space of RBF or the radial b
+basis function kernel has an infinite number of dimensions by varying the h
+hyperparameter Sigma. The data analyst can choose between getting a smooth 
+or curvy decision boundary in the original space.
+

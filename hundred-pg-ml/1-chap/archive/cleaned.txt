@@ -1,0 +1,69 @@
+Machine Learning can be defined as the process of solving a practical problem, i.e. you are
+dealing with a data set which you have gathered through any other format and then you build
+a statistical model based on that data set.
+Now in these there are four types of learning, supervised, semi-supervised, unsupervised
+and reinforcement learning.
+Now supervised learning, there is something called a data set which is a collection of
+labeled examples. Now each element xi among n is called a feature vector. Now a feature
+vector is one in which each dimension is j of one or contains the, that describes the
+examples alone. So these features are what that are used to create the label based upon
+that or the target class. Now the goal of supervised learning is used to, is to use the data set
+to produce a model that takes the feature, feature vector x as input and outputs information
+that allows, reducing the label for this feature vector.
+Now after all of this we have unsupervised learning where the data is a collection of
+unlabeled data set where we do not know what the target class is or the target class is
+non-existent. Later on we have to create a model that takes a feature x and transforms
+it into another vector or can be, it's just to find a unique pattern within the data set
+that has been given to it. Now there are multiple types of models under the unsupervised learning
+which are trustering dimensionality reduction and outlier detection are the three major ones.
+Then we have semi-supervised learning. In semi-supervised learning we will have both
+of the data sets that is unlabeled data sets as well as labeled data set where the unlabeled
+is higher and we are just teaching the algorithm to find or to compute a better model.
+Then you have reinforcement learning where the aid model is able to perceive the state
+of that endowment as a vector of the features. The machine can execute a sequence of actions
+based upon the state. Now then it can decide whether to give a reward or a penalty and
+from this what it expects is to learn a policy over which the algorithm can be learned.
+Now it is analogous to the function that we find in supervised learning.
+Now the action is optimal if it maximizes the expected average reward. Now after this
+we have the detailed version of supervised learning where we have something called an
+input and output and we give the input and we expect an output depending on the data set.
+So now we will use the basic model of classification and regression. Now classification is either
+to tell there are only limited number of outputs that are available whereas in regression
+there are infinite number of outputs that are available for that particular target class
+that is finding. Now here we are taking an example of finding whether an email is spam
+or not spam but for and for this we use the supervised learning method algorithm called
+support vector machine. Now in this support vector machine it can decide if it is spam
+or if it has a numerical value of plus one and if it is not spam if it has the value of
+minus one. Now at this point you have a data set and a learning algorithm. Now you have
+to apply this learning algorithm to the data set to get the model or the function.
+Now at SVMC every feature has a point in a high dimensional space assuming if we have
+only two features and we are using only two so that it is visually appealing for us.
+Now but there are a higher number of parameters. Now in machine learning the boundary separating
+the examples of different classes is called the decision boundary. Now the equation of
+the hyper plane is given by two parameters a real value vector w of the same dimensionality
+as an input feature x and a real number b which can be said to be as weight and bias.
+Now again we use intuition to tell what it is. After this the SVM leverages the data
+set and finds the optimal weight w and b for parameters w and b. Once the learning algorithm
+identifies these optimum values it creates the model f of x. Now predict whether an email
+is spam or not using the news. You have to take the text of an image, convert it into
+a feature vector and multiply this with the vector and subtract b and take the sign of
+that result. This will give us the prediction. Now after this here we will have the thing
+but we would also prefer that hyper plane separates the positive examples from the negative ones
+with the largest margin. Now the margin is the distance between the closest examples of
+two classes as defined by the decision boundary. A large margin contributes to a better generalization
+that is how well the model will classify new examples in this feature. Now we need to minimize
+the equilibrium norm of w which is denoted by double mod of w. Now the solution of this
+optimizing problem given by w and b is called the statistical model or simply the model.
+The process of building the model is called as training. Now SVM can also incorporate
+kernels that can make the decision boundary arbitrarily nonlinear. In some cases it could
+be impossible to perfectly separate the two groups of points because of noise in the data,
+errors of labeling or outliers which are completely different from the typical example in the
+data set. Another version of SVM is to incorporate a penalty hypermeter for misclassification
+of training examples of specific classes. Now the form of the decision boundary determines
+the accuracy of the model. Now the form of the decision boundary, the way it is algorithmically
+or mathematically computed based on the training data differentiates one learning algorithm
+from another. Now in practice there are two other essential differentiators of learning
+algorithms to consider. Speed of the model building and the prediction processing time.
+And another is we have the form of the decision boundary. So these are the three main factors
+that differentiate the algorithm with learning algorithms. This is in from the high 100 page
+machine learning book 1 chapter 1, 1 to 1.3 section.

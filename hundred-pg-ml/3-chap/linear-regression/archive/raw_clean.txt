@@ -1,0 +1,34 @@
+Linear Regression is a popular regression learning algorithm that learns a 
+model as a linear combination of features of the input example. This model 
+has two parameters: a vector w of dimension d and a bias, which is a scalar
+scalar.
+
+To find the optimal values of w and b, we need to minimize the loss functio
+function, specifically the root mean square error. This choice of loss func
+function is called squared error loss, and it's used in all model-based lea
+learning algorithms. The cost function, also known as empirical risk, is th
+the average loss obtained by applying the model to the training data.
+
+There are several reasons why we take the square of the loss rather than it
+its absolute value or a higher power. One reason is that squaring makes the
+the derivative continuous, which is necessary for optimization algorithms l
+like gradient descent. Additionally, squaring penalizes high variance more 
+than low variance, which helps to reduce overfitting.
+
+Now, you might wonder why we choose a linear form of the model in the first
+first place. One practical justification is that linear models are simple a
+and easy to implement. Using a complex model can lead to overfitting, where
+where the model performs well on training data but poorly on new, unseen da
+data.
+
+For example, a polynomial of degree 10 might fit the training data perfectl
+perfectly but fail to generalize to new data. In contrast, linear regressio
+regression rarely overfits because its simple form reduces the risk of fitt
+fitting the noise in the training data.
+
+Finally, using squared error in the loss function provides another benefit:
+benefit: it penalizes large errors more heavily than small ones. This means
+means that large variance is penalized more than small variance, which help
+helps to prevent overfitting and improve the model's generalization perform
+performance.
+

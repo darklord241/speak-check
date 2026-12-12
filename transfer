@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+
+filename="$1"
+curr_dir="$PWD"
+cd "/mnt/c/Users/swaya/OneDrive/Documents/Sound Recordings"
+latest_file=$(ls -t *.m4a 2>/dev/null | head -n 1)
+cp "${latest_file}" "${curr_dir}/"

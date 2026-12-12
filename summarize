@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+
+echo "Working on it"
+
+# Transferring the file 
+curr_dir="$PWD"
+WINDOWS_DIR="/mnt/c/Users/swaya/OneDrive/Documents/Sound Recordings"
+latest_file=$(ls -t "$WINDOWS_DIR"/*.m4a 2>/dev/null | head -n 1)
+cp "${latest_file}" "$curr_dir/"
+
+FILENAME=$(basename "$latest_file")
+INPUT_FILE="$curr_dir/$FILENAME"
+BOOK=$2
+
+CLEAN_UP="$HOME/books/clean-up-prompt"
+MASTER_PROMPT="$HOME/books/master-prompt"
+
+if [ ! -f "$INPUT_FILE" ]; then
+    echo "Error: File $INPUT_FILE not there man, go record."
+    exit 1
+fi
+
+ffmpeg -i "$INPUT_FILE" -ar 16000 -ac 1 -af "highpass=f=200, lowpass=f=3000, loudnorm" cleaned.wav
+
+echo " FINISHED FFMPEG"
+
+source "$HOME/books/venv/bin/activate"
+whisper cleaned.wav --model small --language en --initial_prompt "Machine Learning, $BOOK" --output_format txt --output_dir .
+deactivate
+
+echo "FINISHED WHISPER"
+
+cat cleaned.txt | ollama run llama3.2 "Instruction: $(cat $CLEAN_UP)" | sed 's/\x1b\[[0-9;]*[a-zA-Z]//g' > raw_clean.txt
+
+echo "FINISHED CLEANING"
+
+cat raw_clean.txt | ollama run llama3.2 "Instruction: $(cat $MASTER_PROMPT)" | sed 's/\x1b\[[0-9;]*[a-zA-Z]//g' > notes.md
+
+echo "FINISHED SUMMARIZING"
+
+mkdir -p ./archive
+mv "$INPUT_FILE" cleaned.wav cleaned.txt raw_clean.txt ./archive/
+
+echo "Finished"

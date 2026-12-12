@@ -1,0 +1,44 @@
+Linear Regression is a popular regression learning algorithm that learns a model which
+is a linear combination of features of the input example.
+This has two parameters which is a vector w of d dimension and a bias which is a scalar.
+Now we want to find the optimal values of w and b and obviously the optimal values of
+parameters define the model that makes the most accurate predictions.
+Now the boundary that is created here must be close to the data points or the examples
+that is given here.
+Now the solution for this can be said to be by minimizing the following expression.
+The following expression is the loss function which is the root mean square error.
+Now this particular choice of the loss function is called squared error loss and all model
+based learning algorithms have a loss function and what we do to find the best model is we
+try to minimize the objective known as the cost function and in linear regression the
+cost function is given by the average loss also called as a empirical risk.
+This empirical risk for a model is the average of all penalties that is the squared error
+loss obtained by applying the model to the training data.
+Now why do we take only the square of the particular loss and not cube or just the absolute
+value of it?
+Now there are certain reasons behind this but why do we take linear in the first of
+all?
+Why can't we take different things?
+So if you make different decisions about the form of model, the form of loss function
+and have a choice of algorithm that maximizes the average loss to find the best values of
+parameter, you would end up inventing a different machine learning algorithm.
+Now one practical justification of the choice of linear form of the model is that it is
+simple.
+Why use a complex model when you can use a simple one?
+And another consideration is that the linear models rarely overfit.
+Overfitting is a property of a model such that the model predicts very well labels of
+the examples used during training but frequently makes errors when applied to examples that
+weren't seen by the learning algorithm during the training.
+Now an example of overfitting in regression cannot be seen in linear regression but the
+same cannot be said for a polynomial of degree 10 which will completely overfit for the training
+data and give errors for the testing data.
+Now why would you choose that the error must be squared?
+Now this can be stated that the squaring the error before summing is convenient.
+Why is it so?
+Because it does not have, because it has a continuous derivative unlike the absolute
+value which makes the function smooth so that we can use the gradient descent or rather
+optimization algorithms which use the derivatives to find out the optimal values.
+One more thing is it penalties the higher variance and the lower variance accordingly
+which means that the higher variance will be squared which means it will be penalized
+higher and the smaller errors will be penalized lower because numbers less than one squared
+will become even lower.
+Now this is one benefit of using the squared error of in linear regression.
